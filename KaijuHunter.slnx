@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BugHuntGame/KaijuHunter.csproj" />
+  <Project Path="MonoGameLibrary/MonoGameLibrary.csproj" />
+</Solution>
